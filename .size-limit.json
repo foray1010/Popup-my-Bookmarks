@@ -1,7 +1,7 @@
 [
   {
     "path": "build/production/common.js",
-    "limit": "93.98 kB"
+    "limit": "95.44 kB"
   },
   {
     "path": "build/production/options.css",
@@ -13,7 +13,7 @@
   },
   {
     "path": "build/production/options.js",
-    "limit": "4.73 kB"
+    "limit": "4.64 kB"
   },
   {
     "path": "build/production/popup.css",
@@ -25,6 +25,6 @@
   },
   {
     "path": "build/production/popup.js",
-    "limit": "11.83 kB"
+    "limit": "11.73 kB"
   }
 ]
